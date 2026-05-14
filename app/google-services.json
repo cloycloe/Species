@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "228575383795",
+    "project_id": "hamitrekscan-ab2cc",
+    "storage_bucket": "hamitrekscan-ab2cc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:228575383795:android:7ad6f256e63bd892b22786",
+        "android_client_info": {
+          "package_name": "com.example.species"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXnDwI26xLgJep5RQZVpuTYKxKq8nzor0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

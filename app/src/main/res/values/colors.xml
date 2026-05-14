@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="green_primary">#1F6B4F</color>
+    <color name="green_light">#2F8A67</color>
+    <color name="green_dark">#174C38</color>
+    <color name="green_surface">#F4FAF6</color>
+    <color name="green_surface_alt">#E6F2EA</color>
+    <color name="surface_card">#FCFEFC</color>
+    <color name="text_primary">#17241D</color>
+    <color name="text_secondary">#607066</color>
+    <color name="stroke_soft">#C9DDD0</color>
+    <color name="accent_warm">#D99A4E</color>
+    <color name="warning_surface">#FFF4E6</color>
+    <color name="warning_stroke">#F0C48A</color>
+    <color name="warning_text">#9A5A13</color>
+    <color name="danger_primary">#D14343</color>
+    <color name="danger_surface">#FDEBEB</color>
+    <!-- Full-screen onboarding: avoids harsh pure-black letterboxing -->
+    <color name="onboarding_backdrop">#0E1913</color>
+    <!-- Login/signup blocking overlay: dark scrim so spinner stays visible -->
+    <color name="loading_scrim">#B312241D</color>
+</resources>

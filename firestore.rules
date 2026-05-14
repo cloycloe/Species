@@ -1,0 +1,84 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function callerRole() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role;
+    }
+
+    function isAdmin() {
+      return isSignedIn()
+        && (callerRole() == 'admin' || callerRole() == 'super_admin');
+    }
+
+    // --- Users profiles ---
+    match /users/{uid} {
+      allow create, update: if isSignedIn() && request.auth.uid == uid;
+
+      allow read: if isSignedIn()
+        && (request.auth.uid == uid || isAdmin());
+    }
+
+    // --- User scans backup: users/{uid}/scans/{scanId} ---
+    match /users/{uid}/scans/{scanId} {
+      allow read: if isSignedIn()
+        && (request.auth.uid == uid || isAdmin());
+
+      allow create, update: if isSignedIn()
+        && request.auth.uid == uid;
+
+      allow delete: if isSignedIn()
+        && (request.auth.uid == uid || isAdmin());
+    }
+
+    // --- Denormalized list for admin (all_scans) ---
+    match /all_scans/{docId} {
+      allow read: if isAdmin();
+
+      allow create, update: if isSignedIn()
+        && request.resource.data.ownerUid == request.auth.uid;
+
+      allow delete: if isSignedIn()
+        && (resource.data.ownerUid == request.auth.uid || isAdmin());
+    }
+
+    // Historical records (BMS / PAMB)
+    match /historical_records/{recordId} {
+      allow read: if isSignedIn();
+      allow write: if isAdmin();
+    }
+
+    // Captures (Document Species / field notes)
+    match /captures/{captureId} {
+      allow read: if isSignedIn()
+        && (isAdmin() || resource.data.ownerUid == request.auth.uid);
+
+      allow create: if isSignedIn()
+        && request.resource.data.ownerUid == request.auth.uid;
+
+      allow update, delete: if isSignedIn()
+        && (isAdmin() || resource.data.ownerUid == request.auth.uid);
+    }
+
+    // Species text overrides
+    match /species_overrides/{speciesKey} {
+      allow read: if isSignedIn();
+      allow write: if isAdmin();
+    }
+
+    // Legacy scans collection (if still used)
+    match /scans/{scanId} {
+      allow read: if isSignedIn()
+        && (isAdmin() || resource.data.ownerUid == request.auth.uid);
+
+      allow create: if isSignedIn()
+        && request.resource.data.ownerUid == request.auth.uid;
+
+      allow update, delete: if isAdmin();
+    }
+  }
+}

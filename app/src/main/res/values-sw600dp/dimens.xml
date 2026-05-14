@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_header_padding_top">16dp</dimen>
+    <dimen name="screen_header_logo_size">60dp</dimen>
+    <dimen name="screen_header_badge_text">11sp</dimen>
+    <dimen name="screen_header_title_text">28sp</dimen>
+    <dimen name="screen_header_subtitle_text">13sp</dimen>
+    <dimen name="screen_section_title_text">20sp</dimen>
+    <dimen name="screen_section_subtitle_text">13sp</dimen>
+    <dimen name="screen_stat_number_text">24sp</dimen>
+    <dimen name="screen_stat_label_text">12sp</dimen>
+    <dimen name="bottom_nav_height">64dp</dimen>
+    <dimen name="bottom_nav_icon_size">23dp</dimen>
+    <dimen name="bottom_nav_text_size">10sp</dimen>
+    <dimen name="bottom_nav_vertical_padding">3dp</dimen>
+</resources>

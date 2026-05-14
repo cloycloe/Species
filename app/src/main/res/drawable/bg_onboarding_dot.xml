@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <shape android:shape="oval">
+            <size
+                android:width="@dimen/onboarding_dot_size"
+                android:height="@dimen/onboarding_dot_size" />
+            <solid android:color="@color/green_primary" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <size
+                android:width="@dimen/onboarding_dot_size"
+                android:height="@dimen/onboarding_dot_size" />
+            <solid android:color="#C4D5CC" />
+        </shape>
+    </item>
+</selector>

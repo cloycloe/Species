@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Login Screen Dimensions -->
+    <dimen name="login_header_text_size">28sp</dimen>
+    <dimen name="login_header_margin_top">32dp</dimen>
+    
+    <!-- Responsive text sizes -->
+    <dimen name="text_size_small">12sp</dimen>
+    <dimen name="text_size_medium">16sp</dimen>
+    <dimen name="text_size_large">18sp</dimen>
+    <dimen name="text_size_xlarge">24sp</dimen>
+    
+    <!-- Button dimensions -->
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="button_corner_radius">16dp</dimen>
+    
+    <!-- Card dimensions -->
+    <dimen name="card_corner_radius">24dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_padding">20dp</dimen>
+    
+    <!-- Header dimensions -->
+    <dimen name="screen_header_padding_top">12dp</dimen>
+    <dimen name="screen_header_logo_size">52dp</dimen>
+    <dimen name="screen_header_badge_text">10sp</dimen>
+    <dimen name="screen_header_title_text">24sp</dimen>
+    <dimen name="screen_header_subtitle_text">12sp</dimen>
+    <dimen name="screen_section_title_text">18sp</dimen>
+    <dimen name="screen_section_subtitle_text">12sp</dimen>
+    <dimen name="screen_stat_number_text">22sp</dimen>
+    <dimen name="screen_stat_label_text">11sp</dimen>
+
+    <!-- Spacing -->
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="spacing_xlarge">32dp</dimen>
+
+    <!-- Bottom navigation -->
+    <dimen name="bottom_nav_height">62dp</dimen>
+    <dimen name="bottom_nav_icon_size">22dp</dimen>
+    <dimen name="bottom_nav_text_size">10sp</dimen>
+    <dimen name="bottom_nav_vertical_padding">3dp</dimen>
+
+    <!-- Onboarding -->
+    <dimen name="onboarding_dot_size">8dp</dimen>
+    <dimen name="onboarding_dot_gap">8dp</dimen>
+</resources>
